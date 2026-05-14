@@ -9,11 +9,11 @@ The objective of this project is to help understand factors influencing loan def
 
 # Dashboard Preview
 
-https://github.com/elrath017/Loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/Dashboard1.png
+![Dashboard1](https://github.com/elrath017/Loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/Dashboard1.png?raw=true)
 
-https://github.com/elrath017/Loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/Dashboard2.png
+![Dashboard2](https://github.com/elrath017/Loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/Dashboard2.png?raw=true)
 
-https://github.com/elrath017/Loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/Dashboard3.png
+![Dashboard3](https://github.com/elrath017/Loan-default-risk-analysis/blob/main/Dashboard%20Screenshots/Dashboard3.png?raw=true)
 
 ## Main Dashboard
 - Loan distribution by purpose
