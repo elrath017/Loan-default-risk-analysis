@@ -198,4 +198,4 @@ Aspiring AI Engineer and Data Analyst with experience in:
 
 ### Connect With Me
 
-- LinkedIn: [https://www.linkedin.com/in/rahul-pramanik-284908225/](https://www.linkedin.com/in/rahul-pramanik-284908225/)
+- [LinkedIn](https://www.linkedin.com/in/rahul-pramanik-284908225/)
