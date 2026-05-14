@@ -183,19 +183,3 @@ git clone https://github.com/yourusername/Loan-Default-Risk-Analysis.git
 - Banking and Finance Analytics
 
 ---
-
-# Author
-
-## Rahul Kumar Pramanik
-
-Aspiring AI Engineer and Data Analyst with experience in:
-- Power BI
-- Python
-- Machine Learning
-- Generative AI
-- Data Visualization
-- NLP and LLM Applications
-
-### Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/rahul-pramanik-284908225/)
